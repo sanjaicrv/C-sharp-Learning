@@ -1,0 +1,258 @@
+{
+  "main": {
+    "id": "f8cd44b8182638ee",
+    "type": "split",
+    "children": [
+      {
+        "id": "920ab1721dc0c472",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2761a026628386be",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Welcome.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Welcome"
+            }
+          },
+          {
+            "id": "51ae387c6d4d6ec1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "C sharp/7.Data Types.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "7.Data Types"
+            }
+          },
+          {
+            "id": "63ed897e88acc8e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "C sharp/7.Data Types.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "7.Data Types"
+            }
+          },
+          {
+            "id": "bbff33e6df965917",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "C sharp/7.Data Types.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "7.Data Types"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "a0f2435ba1e98400",
+    "type": "split",
+    "children": [
+      {
+        "id": "e3c302bcfbf98694",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7a89093226e2cd54",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "7a1560f5c983a792",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c5804bb25c7fd082",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "5727ed13a463950a",
+    "type": "split",
+    "children": [
+      {
+        "id": "309bc9d7f3f812be",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6726ea37fee0dad7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "C sharp/Untitled.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c2be099f9ed27600",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "C sharp/Untitled.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "017af85d02609701",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "e8ceee1d1d7df250",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "c533b0b7afaa2415",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "C sharp/Untitled.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "bbff33e6df965917",
+  "lastOpenFiles": [
+    "file:C:/Users/ASUS/Downloads/CSharp_Data_Types_Explained.md",
+    "C sharp/7.Data Types.md",
+    "C sharp/6.Keywords.md",
+    "C sharp/5.Identifiers.md",
+    "C sharp/4.Basic Input and Output.md",
+    "C sharp/3.Compile Time vs Runtime in C sharp.md",
+    "file:C:/Users/ASUS/Downloads/CSharp_Compile_Time_vs_Runtime.md",
+    "file:C:/Users/ASUS/Downloads/CSharp_Keywords_Explained.md",
+    "Backend First Principles/Backend_Engineering_Syllabus.pdf",
+    "Backend First Principles",
+    "New folder",
+    "C sharp/CSharp_Keywords.md",
+    "C sharp/CSharp_Identifiers.md",
+    "C sharp/2.Compiler and Execution.md",
+    "C sharp/1.Introduction to C Sharp.md",
+    "Welcome.md",
+    "C sharp/CSharp_Compilation_and_Execution.md",
+    "C sharp"
+  ]
+}
